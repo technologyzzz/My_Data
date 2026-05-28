@@ -1,0 +1,99 @@
+
+INDOFOOD MASTER ORGANIZATION MAP
+
+RUPS
+│
+├── Board of Commissioners
+│   ├── President Commissioner
+│   ├── Commissioner
+│   ├── Independent Commissioner
+│   ├── Audit Committee
+│   │   ├── Chairman Audit Committee
+│   │   └── Members Audit Committee
+│   └── Nomination & Remuneration Committee
+│       ├── Chairman NRC
+│       └── Members NRC
+│
+├── Board of Directors
+│   ├── President Director
+│   ├── Director
+│   └── Functional Directors
+│
+├── Corporate Functions
+│   ├── Corporate Treasury
+│   │   ├── Treasury Manager
+│   │   ├── Cash Management
+│   │   └── Banking Relations
+│   ├── Corporate Controller
+│   │   ├── Financial Reporting
+│   │   ├── Consolidation
+│   │   ├── Budget Control
+│   │   └── Cost Analysis
+│   ├── Corporate Legal
+│   │   ├── Head of Legal Department
+│   │   ├── Litigation
+│   │   ├── Contract Management
+│   │   └── Corporate Governance
+│   ├── Corporate Internal Audit
+│   ├── Corporate Information Technology
+│   ├── Corporate Secretary
+│   ├── Investor Relations
+│   ├── Procurement
+│   ├── Corporate Human Resources
+│   ├── Corporate Communication
+│   └── Enterprise Risk Management
+│
+└── Group Operations
+    │
+    ├── Agribusiness
+    │   ├── Agribusiness Head
+    │   ├── Plantation Operations
+    │   ├── Mill Operations
+    │   ├── Edible Oil & Fats
+    │   ├── Agronomy / R&D
+    │   ├── Supply Chain
+    │   ├── Finance
+    │   └── HR
+    │
+    ├── Bogasari
+    │   ├── Bogasari Head
+    │   ├── Flour Milling
+    │   ├── Wheat Procurement
+    │   ├── Logistics Port
+    │   ├── Industrial Sales
+    │   ├── QA
+    │   ├── Engineering
+    │   └── Finance / HR
+    │
+    ├── CBP
+    │   ├── CEO CBP
+    │   ├── Noodles Division
+    │   │   ├── Division Head
+    │   │   ├── Senior Brand Manager
+    │   │   ├── Brand Manager
+    │   │   ├── Trade Marketing
+    │   │   ├── Sales Planning
+    │   │   ├── Export Manager
+    │   │   ├── Plant Manager
+    │   │   ├── QA Manager
+    │   │   └── Supply Chain Manager
+    │   ├── Dairy Division
+    │   ├── Snack Foods Division
+    │   ├── Food Seasonings Division
+    │   ├── Nutrition & Special Foods
+    │   ├── Beverages
+    │   ├── Packaging
+    │   ├── Shared Finance
+    │   ├── Shared HR
+    │   └── Shared Supply Chain
+    │
+    └── Distribution
+        ├── Distribution Head
+        ├── National Sales
+        ├── Regional Sales
+        ├── Area Sales Manager
+        ├── Sales Supervisor
+        ├── Sales Representative
+        ├── Merchandiser
+        ├── Logistics / Warehouse
+        └── Sales Capability / Incentive
